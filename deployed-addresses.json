@@ -1,0 +1,164 @@
+{
+  "network": "localhost",
+  "chainId": 31337,
+  "deployedAt": "2026-05-21T03:46:18.547Z",
+  "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "contracts": {
+    "PoolRegistry": "0x8A791620dd6260079BF849Dc5567aDC3F2FdC318",
+    "PaymentRouter": "0x610178dA211FEF7D417bC0e6FeD39F05609AD788"
+  },
+  "tokens": {
+    "INRc": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "USDc": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+    "EURc": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+    "GBPc": "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9",
+    "CHFc": "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9",
+    "AUDc": "0x5FC8d32690cc91D4c39d9d3abcBD16989F875707",
+    "NZDc": "0x0165878A594ca255338adfa4d48449f69242Eb8F",
+    "SGDc": "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853",
+    "MYRc": "0x2279B7A0a67DB372996a5FaB50D91eAA73d2eBe6"
+  },
+  "pools": {
+    "INRc": "0xB7f8BC63BbcaD18155201308C8f3540b07f84F5e",
+    "EURc": "0x68B1D87F95878fE05B998F19b66F4baba5De1aed",
+    "GBPc": "0x4A679253410272dd5232B3Ff7cF5dbB88f295319",
+    "CHFc": "0x84eA74d481Ee0A5332c457a4d796187F6Ba67fEB",
+    "AUDc": "0x998abeb3E57409262aE5b751f60747921B33613E",
+    "NZDc": "0x5eb3Bc0a489C5A8288765d2336659EbCA68FCd00",
+    "SGDc": "0xCD8a1C3ba11CF5ECfa6267617243239504a98d90",
+    "MYRc": "0xcbEAF3BDe82155F56486Fb5a1072cb8baAf547cc"
+  },
+  "users": {
+    "user_india": {
+      "id": "user_india",
+      "name": "Arjun Kumar",
+      "country": "India",
+      "currency": "INRc",
+      "idx": 1,
+      "address": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "privateKey": "(use hardhat node key)"
+    },
+    "user_usa": {
+      "id": "user_usa",
+      "name": "John Smith",
+      "country": "USA",
+      "currency": "USDc",
+      "idx": 2,
+      "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+      "privateKey": "(use hardhat node key)"
+    },
+    "user_uk": {
+      "id": "user_uk",
+      "name": "Emma Williams",
+      "country": "UK",
+      "currency": "GBPc",
+      "idx": 3,
+      "address": "0x90F79bf6EB2c4f870365E785982E1f101E93b906",
+      "privateKey": "(use hardhat node key)"
+    },
+    "user_germany": {
+      "id": "user_germany",
+      "name": "Hans Mueller",
+      "country": "Germany",
+      "currency": "EURc",
+      "idx": 4,
+      "address": "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65",
+      "privateKey": "(use hardhat node key)"
+    },
+    "user_switzerland": {
+      "id": "user_switzerland",
+      "name": "Sophie Blanc",
+      "country": "Switzerland",
+      "currency": "CHFc",
+      "idx": 5,
+      "address": "0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc",
+      "privateKey": "(use hardhat node key)"
+    },
+    "user_australia": {
+      "id": "user_australia",
+      "name": "Liam Johnson",
+      "country": "Australia",
+      "currency": "AUDc",
+      "idx": 6,
+      "address": "0x976EA74026E726554dB657fA54763abd0C3a0aa9",
+      "privateKey": "(use hardhat node key)"
+    },
+    "user_newzealand": {
+      "id": "user_newzealand",
+      "name": "Olivia Brown",
+      "country": "New Zealand",
+      "currency": "NZDc",
+      "idx": 7,
+      "address": "0x14dC79964da2C08b23698B3D3cc7Ca32193d9955",
+      "privateKey": "(use hardhat node key)"
+    },
+    "user_singapore": {
+      "id": "user_singapore",
+      "name": "Wei Chen",
+      "country": "Singapore",
+      "currency": "SGDc",
+      "idx": 8,
+      "address": "0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f",
+      "privateKey": "(use hardhat node key)"
+    },
+    "user_malaysia": {
+      "id": "user_malaysia",
+      "name": "Ahmad Razak",
+      "country": "Malaysia",
+      "currency": "MYRc",
+      "idx": 9,
+      "address": "0xa0Ee7A142d267C1f36714E4a8F75612F20a79720",
+      "privateKey": "(use hardhat node key)"
+    }
+  },
+  "poolConfig": [
+    {
+      "symbol": "INRc",
+      "usdAmount": 100000,
+      "foreignAmount": 8300000,
+      "pair": "INRc/USDc"
+    },
+    {
+      "symbol": "EURc",
+      "usdAmount": 100000,
+      "foreignAmount": 92000,
+      "pair": "EURc/USDc"
+    },
+    {
+      "symbol": "GBPc",
+      "usdAmount": 100000,
+      "foreignAmount": 79000,
+      "pair": "GBPc/USDc"
+    },
+    {
+      "symbol": "CHFc",
+      "usdAmount": 100000,
+      "foreignAmount": 91000,
+      "pair": "CHFc/USDc"
+    },
+    {
+      "symbol": "AUDc",
+      "usdAmount": 100000,
+      "foreignAmount": 153000,
+      "pair": "AUDc/USDc"
+    },
+    {
+      "symbol": "NZDc",
+      "usdAmount": 100000,
+      "foreignAmount": 164000,
+      "pair": "NZDc/USDc"
+    },
+    {
+      "symbol": "SGDc",
+      "usdAmount": 100000,
+      "foreignAmount": 135000,
+      "pair": "SGDc/USDc"
+    },
+    {
+      "symbol": "MYRc",
+      "usdAmount": 100000,
+      "foreignAmount": 470000,
+      "pair": "MYRc/USDc"
+    }
+  ]
+}

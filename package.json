@@ -1,0 +1,19 @@
+{
+  "name": "defibridge-global",
+  "version": "1.0.0",
+  "description": "DeFiBridge Global — Blockchain Cross-Border Payment Platform",
+  "scripts": {
+    "compile":      "hardhat compile",
+    "test":         "hardhat test",
+    "node":         "hardhat node",
+    "deploy":       "hardhat run scripts/deploy.js --network localhost",
+    "deploy:fresh": "hardhat run scripts/deploy.js --network localhost"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.5"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  }
+}
